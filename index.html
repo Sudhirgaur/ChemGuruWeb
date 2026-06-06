@@ -1,1 +1,106 @@
 
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChemGuru Chemistry Hub</title>
+
+<style>
+body{
+font-family:Arial,sans-serif;
+margin:0;
+background:#f4f7fb;
+}
+
+header{
+background:#003366;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+header h1{
+margin:0;
+color:#FFD700;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:20px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 4px 10px rgba(0,0,0,.1);
+text-align:center;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h2{
+color:#003366;
+}
+
+.btn{
+display:inline-block;
+padding:10px 20px;
+background:#007bff;
+color:white;
+text-decoration:none;
+border-radius:8px;
+margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>CHEMGURU</h1>
+<p>Class 10 • Class 11 • Class 12 Chemistry Resources</p>
+</header>
+
+<div class="container">
+
+<div class="cards">
+
+<div class="card">
+<h2>Class 10</h2>
+<a href="class10/notes.pdf" class="btn">Notes</a><br><br>
+<a href="class10/ncert.pdf" class="btn">NCERT Solutions</a><br><br>
+<a href="class10/pyq.pdf" class="btn">PYQ</a>
+</div>
+
+<div class="card">
+<h2>Class 11</h2>
+<a href="class11/notes.pdf" class="btn">Notes</a><br><br>
+<a href="class11/ncert.pdf" class="btn">NCERT Solutions</a><br><br>
+<a href="class11/pyq.pdf" class="btn">PYQ</a>
+</div>
+
+<div class="card">
+<h2>Class 12</h2>
+<a href="class12/notes.pdf" class="btn">Notes</a><br><br>
+<a href="class12/ncert.pdf" class="btn">NCERT Solutions</a><br><br>
+<a href="class12/pyq.pdf" class="btn">PYQ</a>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
